@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimus support</title>
+<style>
+:root { color-scheme: light dark; --ink: #1d1d1f; --paper: #fbfbf8; --edge: #d8d8d2; --mute: #6e6e73; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ececea; --paper: #161617; --edge: #3a3a3c; --mute: #a1a1a6; } }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem; border-top: 1px solid var(--edge); }
+th { color: var(--mute); font-weight: 600; }
+code { font: 0.88em ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+a { color: inherit; overflow-wrap: anywhere; }
+mark.owner { background: #ffd60a; color: #1d1d1f; padding: 0 0.2em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Mimus support</h1>
+<p>Mimus ("Mimus: Dictation" on the Mac App Store) types what you say into any app and keeps transcripts of your meetings, on your Mac.</p>
+<h2>Contact</h2>
+<p>Email <a href="mailto:facing_humans_8f@icloud.com">facing_humans_8f@icloud.com</a>. We answer in English, usually within two working days.</p>
+<h2>Common questions</h2>
+<h3>Nothing is typed when I dictate</h3>
+<p>Mimus pastes with one Command-V. Allow it under System Settings, Privacy &amp; Security, Accessibility (called Device Control and Data Access on newer macOS), or answer "Turn on" for "Paste for you" in the setup panel. Without it your words are copied and you press Command-V yourself.</p>
+<h3>Dictation doesn't start</h3>
+<p>The speech model (about 450 MB) must be downloaded once: click Download in the setup panel, or click the dots in the menu bar. Mimus also needs the microphone: System Settings, Privacy &amp; Security, Microphone.</p>
+<h3>The other side of a call is missing from a meeting</h3>
+<p>Mimus asks to record your Mac's sound at your first call meeting. If you declined, allow it under System Settings, Privacy &amp; Security, Screen &amp; System Audio Recording.</p>
+<h3>Mimus Pro</h3>
+<p>Pro is bought through the App Store. To get it back on another Mac or after reinstalling, open Settings, General, Mimus Pro and choose Restore Purchases in the window that opens. Manage or cancel a subscription in your App Store account settings. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h3>Deleting your data</h3>
+<p>Everything Mimus keeps is on your Mac. Delete entries in History, or remove the app and its folder <code>~/Library/Containers/com.yannicksplinter.Mimus</code>. If you turned on iCloud sync, Settings, Privacy, iCloud, Delete… removes the copy in your iCloud.</p>
+<h2>Privacy</h2>
+<p>Read the <a href="privacy/">privacy policy</a>.</p>
+</main>
+</body>
+</html>

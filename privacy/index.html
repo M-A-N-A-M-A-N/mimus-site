@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimus privacy policy</title>
+<style>
+:root { color-scheme: light dark; --ink: #1d1d1f; --paper: #fbfbf8; --edge: #d8d8d2; --mute: #6e6e73; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ececea; --paper: #161617; --edge: #3a3a3c; --mute: #a1a1a6; } }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem; border-top: 1px solid var(--edge); }
+th { color: var(--mute); font-weight: 600; }
+code { font: 0.88em ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+a { color: inherit; overflow-wrap: anywhere; }
+mark.owner { background: #ffd60a; color: #1d1d1f; padding: 0 0.2em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy for Mimus</h1>
+<p>Last updated: 9 December 2026</p>
+<p>Mimus ("Mimus: Dictation" on the App Store) is a Mac app that turns speech into text and records and transcribes meetings. It is made by Splinter Studios, the Netherlands.</p>
+<h2>The short version</h2>
+<ul><li>Mimus works entirely on your Mac. Your recordings and transcripts are stored on your Mac and nowhere else.</li><li>There is no account. We run no server. We do not collect, receive or see your recordings, transcripts, keystrokes or usage.</li><li>There is no advertising, no analytics and no tracking in the app.</li><li>Data leaves your Mac only when Mimus downloads a model, or when you yourself turn on something that sends it: a cloud service with your own API key, an AI app you connect, or iCloud sync to your own iCloud account.</li></ul>
+<h2>What Mimus stores on your Mac</h2>
+<p>Mimus is a sandboxed app. Its files are in its own folder:<br><code>~/Library/Containers/com.yannicksplinter.Mimus/Data/Library/Application Support/Mimus/</code></p>
+<table><thead><tr><th>What</th><th>Details</th></tr></thead><tbody>
+<tr><td>Transcripts</td><td>The text of your dictations and meetings, with date, length, title, tags, and the identifier of the app you dictated into (for example <code>com.apple.mail</code>)</td></tr>
+<tr><td>Meeting details</td><td>Speaker labels, any names you gave the speakers and, if you turned on "Suggest speaker names in meetings", the names the AI suggested with the line each came from, and any summary, questions and answers, and typed notes you made for a meeting. If you turned on "Use my calendar for meetings": the matching event's title, time and the names of the people invited</td></tr>
+<tr><td>Questions about your history</td><td>The questions you asked in History, Ask, with their answers and which entries they came from</td></tr>
+<tr><td>Audio</td><td>The recording of each meeting (unless you turn off "Keep meeting audio"; even then the recording is kept when Mimus could not transcribe the meeting, or found no speech in a meeting of 10 seconds or more, so that you can try again). The audio of a dictation is kept only when you ask for it with the keep-audio key or a mode that keeps audio, or when Mimus could not transcribe it, so that you can try again</td></tr>
+<tr><td>Screenshots</td><td>Only the ones you take yourself with the screenshot key while dictating</td></tr>
+<tr><td>Dictionary</td><td>Words and names you add, and spellings Mimus learned if you turned on "Learn from my corrections"</td></tr>
+<tr><td>Modes, tags, categories</td><td>Your own settings for how dictations are handled</td></tr>
+<tr><td>Models</td><td>The speech and language models Mimus downloaded</td></tr>
+<tr><td>Diagnostic log</td><td>A file with times, errors, character counts and the identifiers of apps you dictated into. It can contain a word the Dictionary learned. It is written to leave out the text of what you said. It stays on your Mac</td></tr>
+<tr><td>Settings</td><td>In the app's preferences file, inside the same container</td></tr>
+<tr><td>API keys</td><td>If you add one, it is stored in the macOS Keychain on this Mac only</td></tr>
+</tbody></table>
+<p>How long it is kept:</p>
+<ul><li>Dictations are deleted after 30 days by default, including their audio and screenshots. You can change the period in Settings, Privacy.</li><li>A dictation Mimus could not transcribe (shown as "Not transcribed" in History) keeps its recording until you delete it, so that you can try again.</li><li>Meetings are kept until you delete them.</li><li>You can delete any entry, or clear the history, in the History window. Removing the app's container folder removes everything except API keys. Those are in the macOS Keychain: remove one by clearing its field in Settings, AI, or in the Keychain Access app.</li><li>A meeting you delete is kept on your Mac for 30 days, with its recording, so you can restore it in Settings, Privacy. After 30 days it is removed. "Delete now" in the same place removes it at once.</li><li>Mimus keeps safety copies of your history (text only, no audio) in the same folder: up to 14 recent days and one per month for a year, so a damaged history can be restored. Anything you delete, and any dictation past its period, is removed from these copies as well. A deleted meeting is removed from them too: for its 30 days it exists only in the list of deleted meetings.</li></ul>
+<p>Your Mac's own backups (Time Machine, or any backup tool you use) may include this folder. That is under your control, not ours.</p>
+<h2>Permissions and what each is used for</h2>
+<table><thead><tr><th>Permission</th><th>Used for</th><th>If you say no</th></tr></thead><tbody>
+<tr><td>Microphone</td><td>Recording your voice while you dictate or record a meeting. Mimus listens only while a recording is running</td><td>Mimus cannot record</td></tr>
+<tr><td>Paste keystroke (listed by macOS under Accessibility)</td><td>Pressing Command-V once to paste your words where your cursor is. One more use, only when you press Control-Option-4 in the 3 hours after a meeting: Mimus presses Command-C once to copy the notes you selected, adds what the meeting said about them, and pastes the result over them. Mimus does not use this to read the screen or anything you did not select</td><td>Your words are copied and you paste them yourself</td></tr>
+<tr><td>Input Monitoring</td><td>Two optional features. "Learn from my corrections": for up to 90 seconds after a paste, Mimus follows the keys you press to see how you corrected the pasted text. The keystrokes are held in memory only, are never written to disk and are never sent anywhere. Only the corrected spelling is saved, in your Dictionary. Second, using Caps Lock or Fn as your dictation key. While this permission is on, macOS lets Mimus see key presses the whole time, not only in those 90 seconds. Outside them Mimus only notes that a key was pressed, so that words arriving late are copied instead of pasted into what you are typing, and keeps nothing else</td><td>Those two features are off</td></tr>
+<tr><td>System audio recording</td><td>Recording what your Mac plays during a call, so the other people appear in the meeting transcript</td><td>Meetings record your microphone only</td></tr>
+<tr><td>Screen Recording</td><td>Taking a picture of the front window when you press the screenshot key while dictating. If that window cannot be captured, the picture is of the whole screen it is on</td><td>No screenshots</td></tr>
+<tr><td>Speech Recognition</td><td>Only if you choose Apple's speech engine</td><td>Use one of the other engines</td></tr>
+<tr><td>Reminders and notifications</td><td>Only if you turn on "Suggest reminders": Mimus offers to add a spoken to-do to your Reminders</td><td>No reminders are offered</td></tr>
+<tr><td>Calendars</td><td>Only if you turn on "Use my calendar for meetings": Mimus reads your events on this Mac to name a recorded meeting after its event, offer the invitees as speaker names, offer to record when a meeting starts, and brief you before one. It never changes your calendar. If you also use a cloud AI, event titles and invitee names can be sent to it (see section 2)</td><td>Meetings keep their automatic titles and nothing is read from your calendar</td></tr>
+</tbody></table>
+<p>Mimus also checks which apps currently have an audio stream open, to notice that you are on a call. This reads no audio and needs no permission.</p>
+<h2>When data leaves your Mac</h2>
+<h3>1. Model downloads (always, on first use)</h3>
+<p>Mimus downloads its speech models (with a small helper that listens for your Dictionary words), and a language model if you ask for one, from Hugging Face (huggingface.co, operated by Hugging Face, Inc.). As with any download, Hugging Face receives your IP address and the name of the model requested. If you type in the name of a model of your own choice, that name is sent to Hugging Face too. No recording, transcript or other personal content is sent.</p>
+<p>Hugging Face privacy policy: <a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a></p>
+<h3>2. Cloud AI (off by default, only if you turn it on)</h3>
+<p>Three things must all be true before any text is sent:</p>
+<ol><li>You turned on "Allow cloud services" in Settings, Privacy.</li><li>You chose a service in Settings, AI, and added your own API key for it.</li><li>You answered yes to the question "Send your text to [company]?" for that service.</li></ol>
+<p>When they are, the AI features you use (cleaning up a dictation, titles and tags, suggesting speaker names, searching, summaries, asking a question about a meeting, improving your notes) send the text they work on to the service you chose. That can include the text of your dictations, meetings and saved transcripts, your Dictionary words, your tags, and your mode instructions. If you turned on "Use my calendar for meetings", the titles of your calendar events and the names of the people invited can be sent too: when you ask a question across your History, when Mimus briefs you before a meeting, and wherever the AI reads a meeting that was matched to an event. If you switch on "Clipboard" for a mode, text you copied in the few seconds before you started recording is included with that dictation's cleanup. Audio and screenshots are not sent to the AI service.</p>
+<table><thead><tr><th>Service you can choose</th><th>Who receives the text</th><th>Their privacy policy</th></tr></thead><tbody>
+<tr><td>Claude</td><td>Anthropic</td><td><a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></td></tr>
+<tr><td>OpenAI</td><td>OpenAI</td><td><a href="https://openai.com/policies/privacy-policy">https://openai.com/policies/privacy-policy</a></td></tr>
+<tr><td>Gemini</td><td>Google</td><td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td></tr>
+<tr><td>Groq</td><td>Groq</td><td><a href="https://groq.com/privacy-policy">https://groq.com/privacy-policy</a></td></tr>
+<tr><td>Custom server</td><td>Whoever runs the server address you enter</td><td>Their own terms</td></tr>
+</tbody></table>
+<p>When you save a key, Mimus checks it once by asking the service for its list of models. That request contains your key and no text.</p>
+<p>A custom server running on your own Mac (an address such as <code>localhost</code>) is not a cloud service: nothing leaves your Mac, and it works with "Allow cloud services" off.</p>
+<h3>3. Cloud speech for meetings and imported files (off by default)</h3>
+<p>If you turn on "Allow cloud services", turn on "Transcribe in the cloud" in Settings, Meetings (with Show advanced on, at the bottom of the Settings sidebar), add a key, and answer yes to "Send meeting audio to [company]?", then the audio of your meetings and of files you import is sent to the service you chose for transcription. Only the stretches that contain sound are uploaded. Telling voices apart still happens on your Mac.</p>
+<table><thead><tr><th>Service you can choose</th><th>Who receives the audio</th></tr></thead><tbody>
+<tr><td>OpenAI</td><td>OpenAI</td></tr>
+<tr><td>Groq</td><td>Groq</td></tr>
+<tr><td>Custom server</td><td>Whoever runs the server address you enter</td></tr>
+</tbody></table>
+<p>Dictation audio is never uploaded. Dictation always runs on your Mac.</p>
+<h3>4. AI apps you connect (off by default)</h3>
+<p>In Settings, Privacy, AI apps you can let an AI app on your Mac (for example Claude Desktop or Claude Code) read your Mimus history. That app then starts Mimus's own program on your Mac and asks it questions; Mimus answers with matching dictations and meeting transcripts. Mimus only reads, never changes anything, and opens no network connection for this. What the AI app does with what it reads, including sending it to its own AI service, is set by that app and your agreement with its maker. While the switch is off, Mimus answers no AI app.</p>
+<h3>5. iCloud sync (off by default, only if you turn it on)</h3>
+<p>If you turn on iCloud in Settings, Privacy (or answer yes in the setup panel), Mimus keeps a copy of your History (dictations and meeting transcripts with their titles, tags, summaries, questions and speaker names), your Dictionary, your modes and your "Keep transcripts for" choice in your own private iCloud database, so your other Macs signed in to the same Apple Account get them. Recordings and screenshots are copied only if you also turn on "Recordings and screenshots too". API keys, models, your other settings and the Logbook totals are not copied.</p>
+<p>This copy is in your iCloud account, stored by Apple under Apple's iCloud terms. We run no server and cannot see it. Turn the switch off to stop syncing; "Delete…" in the same place removes the copy in iCloud and keeps everything on your Mac.</p>
+<h3>What applies to data you send to a cloud service</h3>
+<p>It goes straight from your Mac to that company, under your own API key and your own agreement with them. It does not pass through us and we never see it. How long they keep it, and whether they use it to train models, is set by their terms for API customers. Please read those before turning a service on.</p>
+<p>You can stop at any time by turning off "Allow cloud services". Your keys and choices stay saved on your Mac but nothing is sent while the switch is off.</p>
+<h2>What we collect</h2>
+<p><strong>The App Store version: nothing.</strong> It contains no analytics, no crash-reporting service of ours, no advertising and no tracking, and it never contacts a server operated by us.</p>
+<p><strong>The TestFlight beta: anonymous usage counts, only if you say yes.</strong> The beta asks once ("Help improve Mimus") and has a switch in Settings, Privacy; it is off until you turn it on. When on, the beta counts these things on your Mac and sends the totals once a week to TelemetryDeck (TelemetryDeck GmbH, Germany, servers in the EU), which shows us the totals: dictations, dictations that could not be transcribed, how long text took after you pressed stop (under 1 second, 1 to 3, over 3), call meetings, room meetings, meeting tracks transcribed from the file, notes opened, notes enhanced, questions asked about a meeting, meeting summaries, and presses of the screenshot key. Each weekly bundle also carries the app version, the macOS version and the number of days it covers, and a random identifier made new for every bundle, so two weeks can't be linked to each other or to you. It never contains anything you said or typed, any name, any app or website name, any file, or your IP address in a form we can see. Turn the switch off and nothing more is counted or sent, and the counts not yet sent are deleted. TelemetryDeck privacy policy: <a href="https://telemetrydeck.com/privacy/">https://telemetrydeck.com/privacy/</a></p>
+<p>We only receive information you choose to send us directly, for example an email asking for help. We use it to answer you and for nothing else. We delete support emails after 12 months.</p>
+<h2>Apple, TestFlight and the App Store</h2>
+<ul><li><strong>TestFlight beta.</strong> If you use a beta version through TestFlight, Apple collects crash logs, usage information and any feedback you send (including screenshots you attach and, if you were invited by email, your email address) and makes them available to us. We use them only to fix and improve Mimus. This is covered by Apple's TestFlight terms and Apple's privacy policy, and you can turn off sharing of crash and usage data in the TestFlight app.</li><li><strong>App Store.</strong> If you get Mimus from the App Store and have agreed to share analytics with app developers in macOS settings, Apple gives us aggregated, anonymous figures such as download counts and crash reports. We cannot identify you from them.</li><li><strong>Purchases.</strong> Mimus Pro is bought through the App Store. Apple handles the payment; we never receive your payment details. Mimus asks the App Store on your Mac whether Pro is active and saves only that answer (and until when) on your Mac.</li><li><strong>Apple's own features.</strong> If you choose Apple's speech engine or Apple Intelligence for cleanup and summaries, those run through macOS on your Mac under Apple's terms. Reminders you add are stored in your Reminders app and follow your own iCloud settings.</li></ul>
+<p>Apple privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
+<h2>Recording other people</h2>
+<p>Mimus can record meetings, including the other people on a call, without anyone else being notified by the software. You are responsible for telling the people you record and for getting their agreement where the law requires it. Mimus reminds you of this in setup.</p>
+<h2>Children</h2>
+<p>Mimus is not directed at children, and we do not knowingly collect information from anyone, including children. Mimus is not intended for children under 13 (under 16 in the EU).</p>
+<h2>Your rights</h2>
+<p>Because your data is on your Mac and not with us, you can see, export and delete all of it yourself, in the History window or by removing the app's folder. We hold no copy to hand over or erase. For data you sent to a cloud service with your own key, contact that service.</p>
+<p>If you live in the EU, the UK or another place with data-protection law and have a question about this policy, write to us at the address below. You have the right to ask what personal data we hold about you (in practice only support emails), to have it corrected or deleted, and to object to its use. Email us to use these rights. You can also complain to the Dutch data protection authority, the Autoriteit Persoonsgegevens (<a href="https://autoriteitpersoonsgegevens.nl">https://autoriteitpersoonsgegevens.nl</a>).</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published at <a href="https://m-a-n-a-m-a-n.github.io/mimus-site/privacy/">https://m-a-n-a-m-a-n.github.io/mimus-site/privacy/</a> with a new date.</p>
+<h2>Contact</h2>
+<p>Splinter Studios, the Netherlands<br>facing_humans_8f@icloud.com</p>
+</main>
+</body>
+</html>
