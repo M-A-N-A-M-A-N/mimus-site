@@ -24,20 +24,26 @@ mark.owner { background: #ffd60a; color: #1d1d1f; padding: 0 0.2em; }
 <body>
 <main>
 <h1>Mimus support</h1>
-<p>Mimus ("Mimus: Dictation" on the Mac App Store) types what you say into any app and keeps transcripts of your meetings, on your Mac.</p>
+<p>Mimus ("Mimus: Dictation &amp; Transcribe" on the Mac App Store) types what you say into any app and keeps transcripts of your meetings, on your Mac. It needs a Mac with Apple silicon and macOS 14 or later.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:facing_humans_8f@icloud.com">facing_humans_8f@icloud.com</a>. We answer in English, usually within two working days.</p>
 <h2>Common questions</h2>
 <h3>Nothing is typed when I dictate</h3>
-<p>Mimus pastes with one Command-V. Allow it under System Settings, Privacy &amp; Security, Accessibility (called Device Control and Data Access on newer macOS), or answer "Turn on" for "Paste for you" in the setup panel. Without it your words are copied and you press Command-V yourself.</p>
+<p>Mimus pastes with one Command-V. Switch Mimus on under System Settings, Privacy &amp; Security, Accessibility (called Device Control and Data Access on newer macOS), or use Settings, General, Permissions in Mimus. Without it your words are copied and you press Command-V yourself.</p>
 <h3>Dictation doesn't start</h3>
-<p>The speech model (about 450 MB) must be downloaded once: click Download in the setup panel, or click the dots in the menu bar. Mimus also needs the microphone: System Settings, Privacy &amp; Security, Microphone.</p>
+<p>The speech model (about 450 MB) must be downloaded once. Setup does this; Settings, Models shows how far it is and lets you try again. Mimus also needs the microphone: System Settings, Privacy &amp; Security, Microphone.</p>
 <h3>The other side of a call is missing from a meeting</h3>
 <p>Mimus asks to record your Mac's sound at your first call meeting. If you declined, allow it under System Settings, Privacy &amp; Security, Screen &amp; System Audio Recording.</p>
+<h3>A meeting has no transcript yet</h3>
+<p>Meetings use a second speech model (0.6 to 1.6 GB). Until it has downloaded, the meeting waits in History with its recording safe, and is transcribed afterwards.</p>
+<h3>Summaries, questions or cleanup don't work</h3>
+<p>These need macOS 26 or later and one of: Apple Intelligence, a model you download in Settings, Models, or your own API key.</p>
 <h3>Mimus Pro</h3>
 <p>Pro is bought through the App Store. To get it back on another Mac or after reinstalling, open Settings, General, Mimus Pro and choose Restore Purchases in the window that opens. Manage or cancel a subscription in your App Store account settings. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
 <h3>Deleting your data</h3>
 <p>Everything Mimus keeps is on your Mac. Delete entries in History, or remove the app and its folder <code>~/Library/Containers/com.yannicksplinter.Mimus</code>. If you turned on iCloud sync, Settings, Privacy, iCloud, Delete… removes the copy in your iCloud.</p>
+<h3>Recording other people</h3>
+<p>Tell the people you record, and get their agreement where the law asks for it.</p>
 <h2>Privacy</h2>
 <p>Read the <a href="privacy/">privacy policy</a>.</p>
 </main>
